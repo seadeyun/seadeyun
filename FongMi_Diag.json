@@ -8,6 +8,7 @@
       "name": "玩偶 | 饭",
       "type": 3,
       "api": "csp_WoggDiag",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seadeyun/seadeyun/main/custom_spider.jar;md5;0489005f322131634405219bf79b80e9",
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\":[\"https://333.333291.xyz\",\"https://123.666291.xyz\",\"https://yydsys.de5.net\",\"https://woog.nxog.eu.org\",\"https://woggpan.888484.xyz\",\"https://woggpan.xxooo.cf\",\"https://wogg.333232.xyz\",\"https://wogg4k.333232.xyz\"]}"
