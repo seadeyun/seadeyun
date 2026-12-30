@@ -1,14 +1,14 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seadeyun/seadeyun/main/spider_v6.jar;md5;e2e5ce3a8962863942f469a220793fcf",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/seadeyun/seadeyun/main/spider_v7.jar;md5;dd9b87f7c95b065307a660a1225a6b3a",
   "wallpaper": "https://bing.img.run/rand.php",
   "lives": [],
   "sites": [
     {
-      "key": "玩偶gg",
+      "key": "玩偶饭Sea",
       "name": "玩偶 | 饭",
       "type": 3,
-      "api": "csp_Wogg",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seadeyun/seadeyun/main/spider_v6.jar;md5;e2e5ce3a8962863942f469a220793fcf",
+      "api": "csp_WoggSea",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/seadeyun/seadeyun/main/spider_v7.jar;md5;dd9b87f7c95b065307a660a1225a6b3a",
       "searchable": 1,
       "changeable": 0,
       "ext": "{\"siteUrl\":[\"https://333.333291.xyz\",\"https://123.666291.xyz\",\"https://yydsys.de5.net\",\"https://woog.nxog.eu.org\",\"https://woggpan.888484.xyz\",\"https://woggpan.xxooo.cf\",\"https://wogg.333232.xyz\",\"https://wogg4k.333232.xyz\"]}"
